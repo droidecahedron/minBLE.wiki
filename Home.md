@@ -31,3 +31,5 @@
 	]
 }
 ```
+
+`west build -b nrf54l15dk/nrf54l15/cpuapp -p always -- -DCONFIG_DEBUG_OPTIMIZATIONS=y -DCONFIG_DEBUG_THREAD_INFO=y`
